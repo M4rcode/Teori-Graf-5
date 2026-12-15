@@ -8,9 +8,9 @@ Program Python untuk mencari **subsequence naik terpanjang** dari sebuah deret a
 
 Program menggunakan pendekatan **pohon (tree)**:
 
-1. Setiap elemen deret dijadikan cabang dari sebuah *root*.
-2. Elemen sesudahnya yang memenuhi syarat naik dijadikan anak, secara rekursif.
-3. Setiap jalur pada pohon adalah satu subsequence naik. Jalur terpanjang dicari dengan `longestPath`.
+- Setiap elemen deret dijadikan cabang dari sebuah *root*.
+- Elemen sesudahnya yang memenuhi syarat naik dijadikan anak, secara rekursif.
+- Setiap jalur pada pohon adalah satu subsequence naik. Jalur terpanjang dicari dengan `longestPath`.
 
 | Mode        | Syarat   | Keterangan                 |
 |-------------|----------|----------------------------|
